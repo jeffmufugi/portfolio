@@ -11,6 +11,7 @@ import { useRef, useEffect, useState } from 'react';
 import TiltImage from './Tiltimage';
 import transition from './transition';
 import gsap from 'gsap';
+import { CAREER_COMPASS_URL, STREAM_COUNT_URL } from './links';
 
 function Projects() {
 
@@ -152,9 +153,11 @@ function Projects() {
         <div className='opening-theme2' data-scroll-section id="second-section">
           <h1 className='title' style={{ fontSize: "12vw" }} >Career Compass</h1>
           <div style={{ marginTop: "1vw", display: "flex", justifyContent: "space-evenly", flexDirection: "row", alignItems: "center" }}>
-            <button className="btnprev" style={{ height: "5vh", border: "1px solid grey", borderRadius: "2vw" }}
-            onClick={() => window.open("https://careercampus.vercel.app", "_blank")}
-            >Live Website</button>
+            {CAREER_COMPASS_URL && (
+              <button className="btnprev" style={{ height: "5vh", border: "1px solid grey", borderRadius: "2vw" }}
+              onClick={() => window.open(CAREER_COMPASS_URL, "_blank")}
+              >Live Website</button>
+            )}
             <TiltImage src={cc2} style={{width: "67vw",paddingTop:"2vw"}} />
           </div>
         </div>
@@ -162,9 +165,11 @@ function Projects() {
         <div className='opening-theme2' data-scroll-section id="third-section">
           <h1 className='title' style={{ fontSize: "12vw" }} >Stream Count</h1>
           <div style={{ marginTop: "1vw", display: "flex", justifyContent: "space-evenly", flexDirection: "row", alignItems: "center" }}>
-            <button className="btnprev" style={{ height: "5vh", border: "1px solid grey", borderRadius: "2vw" }}
-            onClick={() => window.open("https://streamcount.xyz", "_blank")}
-            >Live Website</button>
+            {STREAM_COUNT_URL && (
+              <button className="btnprev" style={{ height: "5vh", border: "1px solid grey", borderRadius: "2vw" }}
+              onClick={() => window.open(STREAM_COUNT_URL, "_blank")}
+              >Live Website</button>
+            )}
             <TiltImage src={cc3} style={{ width: "67vw",paddingTop:"2vw",height:"auto" }} />
           </div>
         </div>
