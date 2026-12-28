@@ -1,0 +1,127 @@
+/* home.css */
+.homepage {
+  /* background-image: url("../assets/bgimg1.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  width: auto; */
+  min-height: 100vh;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.357), rgba(0, 0, 0, 0.357)),
+    url("../assets/images/bgimg1.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.first-name {
+  margin-left: var(--space-3);
+}
+
+.first-name,
+.last-name {
+  font-size: var(--heading-font-size);
+}
+.last-name {
+  margin-right: var(--space-3);
+}
+
+.nav-bar {
+}
+
+.video-img {
+  width: auto;
+  height: 26vw;
+  display: block;
+}
+
+.paragraph-desc {
+  font-size: var(--par-font);
+  width: 25vw;
+}
+
+.para-video {
+  display: flex;
+  justify-content: space-evenly;
+  flex: 1;
+  align-items: center;
+}
+
+.action {
+  display: flex;
+  flex-direction: column;
+  font-size: var(--action-fonts);
+}
+
+.action a {
+  position: relative;
+  width: fit-content;
+}
+.action a:nth-child(2) {
+  margin-left: 25vw;
+  color: var(--highlight-color);
+}
+
+.action a:nth-child(1) {
+  margin-left: 18vw;
+}
+
+.action a::before {
+  position: absolute;
+  content: "";
+  left: 0;
+  width: 0%;
+  height: 1px;
+  background-color: var(--highlight-color);
+  bottom: -4px;
+  transition: all ease 0.4s;
+}
+
+.action a:nth-child(1):hover::before {
+  /* text-decoration: underline;
+  text-decoration-color: var(--highlight-color);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px; */
+  position: absolute;
+  content: "";
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background-color: var(--highlight-color);
+  bottom: -4px;
+}
+.action a:nth-child(2):hover::before {
+  position: absolute;
+  content: "";
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background-color: white;
+  bottom: -4px;
+}
+
+.home-page-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: var(--action-fonts);
+}
+
+.nav-bar {
+  display: flex;
+  flex-direction: column;
+  margin-left: var(--space-3);
+}
+
+.nav-item {
+  position: relative;
+  padding-bottom: 5px; /* space between text and underline */
+  background: linear-gradient(var(--highlight-color) 0 0) left bottom /
+    var(--d, 0) 1px no-repeat;
+  transition: background-size 0.4s ease;
+}
+
+.nav-item:hover {
+  --d: 100%;
+}

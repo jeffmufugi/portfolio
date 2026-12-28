@@ -1,0 +1,70 @@
+.projects-page {
+  min-height: 100vh;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.357), rgba(0, 0, 0, 0.357)),
+    url("../assets/images/bgimg1.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.projects-title {
+  margin-left: var(--space-3);
+  font-size: var(--heading-font-size);
+}
+
+.text-options {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  font-size: var(--options-font-size);
+  align-items: center;
+}
+
+.text-options h2 {
+  transition: letter-spacing 0.5s ease;
+}
+
+.option:first-child {
+  padding-bottom: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid white;
+}
+
+.option {
+  text-align: center;
+}
+
+.option p {
+  font-size: 1.5rem;
+}
+
+.nav-item {
+  width: fit-content;
+}
+
+.footer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  font-size: var(--par-font);
+}
+.contact-me {
+  align-self: center;
+  color: var(--highlight-color);
+}
+.full-name {
+  width: 100px;
+  align-content: center;
+  font-size: 30px;
+  text-align: center;
+}
+
+.text-options h2:hover {
+  letter-spacing: -5px;
+  color: rgba(240, 248, 255, 0);
+  -webkit-text-stroke-width: 1px; /* Outline width */
+  -webkit-text-stroke-color: var(--highlight-color); /* Outline color */
+}

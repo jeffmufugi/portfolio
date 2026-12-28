@@ -1,0 +1,41 @@
+.resume-page {
+  min-height: 100vh;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.357), rgba(0, 0, 0, 0.357)),
+    url("../assets/images/bgimg1.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.resume-section {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+}
+
+.resume-section a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+}
+
+.resume-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+}
+
+.resume-section a {
+  font-size: var(--action-fonts);
+  color: var(--highlight-color);
+}
+
+.resume-img {
+  width: min(32vw, 34rem);
+}

@@ -1,0 +1,10 @@
+.awards-page {
+  min-height: 100vh;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.357), rgba(0, 0, 0, 0.357)),
+    url("../assets/images/bgimg1.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  display: flex;
+  flex-direction: column;
+}

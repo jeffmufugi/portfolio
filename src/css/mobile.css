@@ -1,0 +1,42 @@
+/* Phones and narrow windows. Loaded last so it overrides the page styles. */
+@media (max-width: 768px) {
+  :root {
+    --heading-font-size: 5.5rem;
+    --options-font-size: 2.75rem;
+    --par-font: 1.5rem;
+    --action-fonts: 1.5rem;
+    --space-3: 1.25rem;
+  }
+
+  .para-video,
+  .resume-section {
+    flex-direction: column;
+    justify-content: center;
+    gap: 2rem;
+    padding: 1.5rem var(--space-3);
+  }
+
+  .paragraph-desc,
+  .video-img,
+  .resume-img {
+    width: 100%;
+    height: auto;
+  }
+
+  .resume-container,
+  .resume-section a {
+    flex: none;
+  }
+
+  .action {
+    padding-bottom: 2rem;
+  }
+
+  .text-options {
+    padding: 2rem var(--space-3);
+  }
+
+  .option p {
+    font-size: 1.25rem;
+  }
+}
